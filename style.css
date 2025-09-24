@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tektur:wght@400..900&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+
+body {
+    background: black;
+}
+
+.main {
+    background: url('assets/images/bg.png') no-repeat center center;
+    min-height: 70vh;
+    position: relative;
+    background-size: max(1700px, 100vw);
+}
+
+.main .box {
+    width: 100vw;
+    height: 70vh;
+    background: black;
+    opacity: 0.54;
+    position: absolute;
+    top: 0;
+
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    height: 100px;
+}
+
+nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+
+    font-family: "Martel Sans", sans-serif;
+    /* font-weight: 400; */
+    font-style: normal;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    z-index: 2;
+    gap: 14px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.hero> :first-child {
+    font-size: 45px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.separation {
+    height: 6px;
+    background: rgb(48, 48, 48);
+}
+
+.btn {
+    padding: 8px 28px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border-radius: 4px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 15px 30px;
+    ;
+    font-size: 17px;
+    border-radius: 4px;
+    border: none;
+    font-size: x-large;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+
+}
+
+.main input {
+    padding: 18px 225px 19px 14px;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: white;
+    padding-bottom: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    flex-wrap: wrap;
+    /* gap: 16px; */
+    /* margin-top: 20px; */
+}
+
+.secimg {
+    position: relative;
+    width: 50vw;
+    max-width: 700px;
+    min-width: 300px;
+    aspect-ratio: 16/9;
+    margin: auto;
+    min-height: 170px;
+}
+
+.secimg img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: relative;
+    z-index: 2;
+    object-fit: contain;
+}
+
+.video-wrapper {
+    position: absolute;
+    top: 18%;
+    left: 13%;
+    width: 74%;
+    height: 64%;
+    z-index: 1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.secimg video {
+    z-index: 2;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+
+
+.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+
+.first>div :first-child {
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+.first>div :nth-child(2) {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.faq {
+    background: black;
+    color: white;
+    padding: 50px;
+
+}
+
+.faq h2 {
+    font-size: 48px;
+    text-align: center;
+
+}
+
+.faqbox svg {
+    width: 24px;
+    height: 24px;
+    fill: white;
+}
+
+.faqbox {
+    transition: all 0.3s ease-out;
+    font-size: 20px;
+    display: flex;
+    padding: 24px;
+    background-color: #2d2d2d;
+    ;
+    max-width: 60vw;
+    margin: 10px auto;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+
+.que {
+    padding: 34px 0;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+}
+
+.footer-items {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+footer a {
+    color: white;
+    font-size: 14px;
+}
+
+@media (max-width: 1200px) {
+    .footer {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-items {
+        text-align: center;
+    }
+
+    .footer-items a {
+        font-size: 16px;
+    }
+
+    .secimg {
+        width: 95vw;
+        min-width: 200px;
+        min-height: 120px;
+    }
+}
+@media screen and (max-width: 1300px) {
+
+    nav {
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .secImg img {
+        width: 305px;
+    }
+
+    .secImg video {
+        width: 305px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .faq h2 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 75px 0;
+    }
+
+    .footer-item {
+        align-items: center;
+    }
+
+}
